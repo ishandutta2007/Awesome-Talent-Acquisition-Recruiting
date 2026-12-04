@@ -58,90 +58,90 @@ The global talent acquisition and recruiting software market is estimated at rou
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count.*
+*Sorted descending by GitHub Stars_Count.*
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code/open-source workflow automation tool used to automate candidate status emails, Slack interview scorecards, job board webhooks, and onboarding triggers.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative that transforms relational SQL databases into collaborative candidate tracking boards, public job forms, and talent pools.
 
-- **[Plane](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+- **[Plane](https://github.com/makeplane/plane)** [![GitHub_Stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
   Open-source work management platform adaptable for tracking recruiting sprints, hiring manager intake requests, and multi-stage onboarding checklists.
 
-- **[Twenty CRM](https://github.com/twentyhq/twenty)** [![GitHub stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
+- **[Twenty CRM](https://github.com/twentyhq/twenty)** [![GitHub_Stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
   Modern, extensible open-source CRM easily customized as a proactive Candidate Relationship Management (CRM) pipeline for passive talent sourcing.
 
-- **[Odoo (Recruitment & Sign Suite)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Recruitment & Sign Suite)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP uniting public job boards, visual Kanban applicant pipelines, automated email templates, survey assessments, and e-signed offer letters.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source business intelligence platform used by Talent Ops teams to build time-to-hire, source-of-hire, pass-through rate, and diversity funnel dashboards.
 
-- **[Cal.com](https://github.com/calcom/cal.com)** [![GitHub stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
+- **[Cal.com](https://github.com/calcom/cal.com)** [![GitHub_Stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
   Leading open-source scheduling infrastructure widely used by recruiting teams for candidate self-scheduling, round-robin recruiter panels, and collective interviews.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   OCR archiving and tagging of candidate resumes, signed offer letters, and background check authorizations.
 
-- **[Directus](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open-source headless CMS and data platform used to power custom branded career portals, job boards, and candidate application backends.
 
-- **[Jitsi Meet](https://github.com/jitsi/jitsi-meet)** [![GitHub stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=social&color=white)](https://github.com/jitsi/jitsi-meet/stargazers)  
+- **[Jitsi Meet](https://github.com/jitsi/jitsi-meet)** [![GitHub_Stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=social&color=white)](https://github.com/jitsi/jitsi-meet/stargazers)  
   Self-hosted, browser-based video interviewing without requiring candidates to install proprietary clients.
 
-- **[Resume-Matcher](https://github.com/srbhr/Resume-Matcher)** [![GitHub stars](https://img.shields.io/github/stars/srbhr/Resume-Matcher?style=social&color=white)](https://github.com/srbhr/Resume-Matcher/stargazers)  
+- **[Resume-Matcher](https://github.com/srbhr/Resume-Matcher)** [![GitHub_Stars](https://img.shields.io/github/stars/srbhr/Resume-Matcher?style=social&color=white)](https://github.com/srbhr/Resume-Matcher/stargazers)  
   Open-source AI-powered resume parser and job description matching tool using NLP and vector embeddings to rank and evaluate candidate-role alignment.
 
-- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
   Open-source low-code platform for building internal recruiting portals, interviewer feedback apps, and hiring manager approval dashboards.
 
-- **[authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Automated SCIM/SSO account provisioning the moment a candidate moves to "Hired" in the ATS.
 
-- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   Open-source document signing and fillable PDF platform ideal for self-hosting offer letters, NDAs, equity agreements, and new-hire tax forms.
 
-- **[Documenso](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   Open-source digital signature infrastructure providing cryptographic audit trails and template workflows for sending and tracking employment offers.
 
-- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Open-source experience and intake form platform suited for custom job application forms, candidate experience surveys, and interviewer feedback scorecards.
 
-- **[Typebot](https://github.com/baptisteArno/typebot.io)** [![GitHub stars](https://img.shields.io/github/stars/baptisteArno/typebot.io?style=social&color=white)](https://github.com/baptisteArno/typebot.io/stargazers)  
+- **[Typebot](https://github.com/baptisteArno/typebot.io)** [![GitHub_Stars](https://img.shields.io/github/stars/baptisteArno/typebot.io?style=social&color=white)](https://github.com/baptisteArno/typebot.io/stargazers)  
   Open-source conversational form and chatbot builder ideal for automated candidate pre-screening, FAQ answering, and qualification flows.
 
-- **[Frappe HR (ERPNext Recruitment Module)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (ERPNext Recruitment Module)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Comprehensive open-source HR and ERP platform featuring job requisitions, public job portals, applicant tracking, interview feedback, job offers, and onboarding.
 
-- **[Baserow](https://github.com/bram2w/baserow)** [![GitHub stars](https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white)](https://github.com/bram2w/baserow/stargazers)  
+- **[Baserow](https://github.com/bram2w/baserow)** [![GitHub_Stars](https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white)](https://github.com/bram2w/baserow/stargazers)  
   Self-hosted, no-code relational databases managing talent pools, referral submissions, and hiring pipelines.
 
-- **[Judge0](https://github.com/judge0/judge0)** [![GitHub stars](https://img.shields.io/github/stars/judge0/judge0?style=social&color=white)](https://github.com/judge0/judge0/stargazers)  
+- **[Judge0](https://github.com/judge0/judge0)** [![GitHub_Stars](https://img.shields.io/github/stars/judge0/judge0?style=social&color=white)](https://github.com/judge0/judge0/stargazers)  
   Open-source online code execution API used to build automated technical coding assessments and take-home challenges.
 
-- **[Easy!Appointments](https://github.com/alextselegidis/easyappointments)** [![GitHub stars](https://img.shields.io/github/stars/alextselegidis/easyappointments?style=social&color=white)](https://github.com/alextselegidis/easyappointments/stargazers)  
+- **[Easy!Appointments](https://github.com/alextselegidis/easyappointments)** [![GitHub_Stars](https://img.shields.io/github/stars/alextselegidis/easyappointments?style=social&color=white)](https://github.com/alextselegidis/easyappointments/stargazers)  
   Self-hosted open-source appointment scheduling web app adaptable for coordinating recruiter phone screens, hiring manager slots, and calendar syncs.
 
-- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Modern open-source Django HRMS with a dedicated recruitment module supporting Kanban candidate stages, skill ratings, interview scheduling, and seamless onboarding.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Established open-source HRIS providing vacancy management, candidate tracking, interview scheduling, and smooth conversion of hired applicants into employee records.
 
-- **[pyresparser](https://github.com/OmkarPathak/pyresparser)** [![GitHub stars](https://img.shields.io/github/stars/OmkarPathak/pyresparser?style=social&color=white)](https://github.com/OmkarPathak/pyresparser/stargazers)  
+- **[pyresparser](https://github.com/OmkarPathak/pyresparser)** [![GitHub_Stars](https://img.shields.io/github/stars/OmkarPathak/pyresparser?style=social&color=white)](https://github.com/OmkarPathak/pyresparser/stargazers)  
   Open-source Python NLP library for extracting structured candidate names, emails, phone numbers, skills, education, and work experience from PDF/DOCX resumes.
 
-- **[OpenCATS](https://github.com/opencats/OpenCATS)** [![GitHub stars](https://img.shields.io/github/stars/opencats/OpenCATS?style=social&color=white)](https://github.com/opencats/OpenCATS/stargazers)  
+- **[OpenCATS](https://github.com/opencats/OpenCATS)** [![GitHub_Stars](https://img.shields.io/github/stars/opencats/OpenCATS?style=social&color=white)](https://github.com/opencats/OpenCATS/stargazers)  
   Established, full-featured open-source Applicant Tracking System (ATS) offering job order management, candidate resume indexing, email templates, and recruiter pipelines.
 
-- **[MintHCM](https://github.com/minthcm/minthcm)** [![GitHub stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers)  
+- **[MintHCM](https://github.com/minthcm/minthcm)** [![GitHub_Stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers)  
   Open-source Human Capital Management system built on SuiteCRM focusing on candidate sourcing, recruitment funnels, competency matching, and onboarding.
 
-- **[Sentrifugo](https://github.com/sentrifugo/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sentrifugo/sentrifugo?style=social&color=white)](https://github.com/sentrifugo/sentrifugo/stargazers)  
+- **[Sentrifugo](https://github.com/sentrifugo/sentrifugo)** [![GitHub_Stars](https://img.shields.io/github/stars/sentrifugo/sentrifugo?style=social&color=white)](https://github.com/sentrifugo/sentrifugo/stargazers)  
   Free, configurable open-source Human Resource Management System featuring resource requisitions, multi-round interview tracking, and background check workflows.
 
-- **[CandidATS](https://github.com/candidats/candidats)** [![GitHub stars](https://img.shields.io/github/stars/candidats/candidats?style=social&color=white)](https://github.com/candidats/candidats/stargazers)  
+- **[CandidATS](https://github.com/candidats/candidats)** [![GitHub_Stars](https://img.shields.io/github/stars/candidats/candidats?style=social&color=white)](https://github.com/candidats/candidats/stargazers)  
   Modernized open-source fork of OpenCATS built for internal HR teams and staffing agencies with enhanced UI, candidate portals, and reporting workflows.
 
 ---
